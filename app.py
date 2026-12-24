@@ -32,8 +32,8 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-model = joblib.load("models/spam_model.pkl")
-tfidf = joblib.load("models/tfidf.pkl")
+model = joblib.load("spam_model.pkl")
+tfidf = joblib.load("tfidf.pkl")
 
 html_junk = {"nbsp", "font", "arial", "face", "size", "color", "helvetica",
              "verdana", "sans", "serif", "width", "height", "border",
