@@ -1,4 +1,4 @@
 streamlit
-scikit-learn==x.y.z
+scikit-learn==1.10.0
 nltk
 joblib
